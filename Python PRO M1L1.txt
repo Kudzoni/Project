@@ -1,0 +1,6 @@
+sentence = input('Введите предложение: ')
+if len(sentence) > 10:
+    result = sentence[:-10]
+    print('текст без лишних сиволов:', result)
+else:
+    print("Исходный текст короче 10 символов!")
